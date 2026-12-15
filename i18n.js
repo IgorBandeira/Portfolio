@@ -65,10 +65,12 @@ const translations = {
     "filter.games": "Jogos",
     "filter.todolists": "To Do Lists",
     "filter.backend": "Back-End",
+    "filter.articles": "Artigos",
     "project.formulario": "Formulário Interativo",
     "project.quiz": "Quiz Copa do Mundo de 2022",
     "project.ddd":
       "Domain-Driven Design, Clean Architecture e Hexagonal Architecture: um estudo de caso sobre refatoração de arquiteturas em camadas",
+    "project.tailoring": "Tailoring Orientado à Reutilização em Processos de Software",
     "lightbox.of": "de",
 
     "contact.sub": "Contato",
@@ -137,10 +139,12 @@ const translations = {
     "filter.games": "Games",
     "filter.todolists": "To Do Lists",
     "filter.backend": "Back-End",
+    "filter.articles": "Articles",
     "project.formulario": "Interactive Form",
     "project.quiz": "2022 World Cup Quiz",
     "project.ddd":
       "Domain-Driven Design, Clean Architecture and Hexagonal Architecture: a case study on refactoring layered architectures",
+    "project.tailoring": "Reuse-Oriented Tailoring in Software Processes",
     "lightbox.of": "of",
 
     "contact.sub": "Contact",
@@ -210,10 +214,12 @@ const translations = {
     "filter.games": "Juegos",
     "filter.todolists": "Listas de Tareas",
     "filter.backend": "Back-End",
+    "filter.articles": "Artículos",
     "project.formulario": "Formulario Interactivo",
     "project.quiz": "Quiz Copa del Mundo 2022",
     "project.ddd":
       "Domain-Driven Design, Clean Architecture y Hexagonal Architecture: un estudio de caso sobre la refactorización de arquitecturas en capas",
+    "project.tailoring": "Tailoring Orientado a la Reutilización en Procesos de Software",
     "lightbox.of": "de",
 
     "contact.sub": "Contacto",

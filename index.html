@@ -1,11 +1,17 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio de Igor Bandeira, Desenvolvedor Full Stack." />
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-32x32.png">
-   <title>Meu Portfólio</title>
+    <link rel="alternate" hreflang="pt-BR" href="https://igorbandeira.github.io/Portfolio/" />
+    <link rel="alternate" hreflang="en" href="https://igorbandeira.github.io/Portfolio/?lang=en" />
+    <link rel="alternate" hreflang="es" href="https://igorbandeira.github.io/Portfolio/?lang=es" />
+    <link rel="alternate" hreflang="x-default" href="https://igorbandeira.github.io/Portfolio/" />
+    <title>Meu Portfólio</title>
+    <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));</script>
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
@@ -18,34 +24,47 @@
       <div class="container">
         <div class="row justify-content-between">
           <div class="logo">
-            <a href="#">Meu<span>Portfólio</span></a>
-          </div>
-          <div id="language-selector" style="margin-left: -10px">
-            <a href="#">
-              <img src="https://images.emojiterra.com/twitter/v14.0/1024px/1f1e7-1f1f7.png" alt="" style="height: 30px">
-            </a>
-            <a href="./eng/index.html">
-              <img src="https://s.w.org/images/core/emoji/13.0.1/svg/1f1fa-1f1f8.svg" alt="" style="height: 30px">
-            </a>
+            <a href="#" data-i18n="logo.my">Meu<span data-i18n="logo.portfolio">Portfólio</span></a>
           </div>
           <div class="links">
             <ul class="menu">
               <li class="nav-item">
-                <a href="#home" class="nav-link active">Home <span></span></a>
+                <a href="#home" class="nav-link active" data-i18n="nav.home">Home <span></span></a>
               </li>
               <li class="nav-item">
-                <a href="#about" class="nav-link">Sobre <span></span></a>
+                <a href="#about" class="nav-link" data-i18n="nav.about">Sobre <span></span></a>
               </li>
               <li class="nav-item">
-                <a href="#information" class="nav-link">Informações <span></span></a>
+                <a href="#information" class="nav-link" data-i18n="nav.information">Informações <span></span></a>
               </li>
               <li class="nav-item">
-                <a href="#portfolio" class="nav-link">Projetos <span></span></a>
+                <a href="#portfolio" class="nav-link" data-i18n="nav.projects">Projetos <span></span></a>
               </li>
               <li class="nav-item">
-                <a href="#contact" class="nav-link">Contato <span></span></a>
+                <a href="#contact" class="nav-link" data-i18n="nav.contact">Contato <span></span></a>
               </li>
             </ul>
+          </div>
+          <div class="nav-actions">
+          <div class="lang-switcher">
+            <button
+              type="button"
+              class="lang-button"
+              aria-haspopup="true"
+              aria-expanded="false"
+              aria-label="Selecionar idioma"
+              title="Selecionar idioma"
+              data-i18n-attr="aria-label:lang.label;title:lang.label"
+            >
+              <i class="fas fa-globe" aria-hidden="true"></i>
+              <span class="lang-current">PT</span>
+              <i class="fas fa-chevron-down lang-caret" aria-hidden="true"></i>
+            </button>
+            <ul class="lang-menu" role="menu"></ul>
+          </div>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Alternar tema claro/escuro" title="Alternar tema claro/escuro" data-i18n-attr="aria-label:theme.toggle;title:theme.toggle">
+            <i class="fas fa-moon"></i>
+          </button>
           </div>
           <div class="menu-btn">
             <i class="fas fa-bars"></i>
@@ -75,8 +94,8 @@
           <div class="home-text">
             <h4>Hello, World!</h4>
             <h1>Igor Bandeira</h1>
-            <span>Desenvolvedor Full Stack</span>
-            <p>
+            <span data-i18n="home.role">Desenvolvedor Full Stack</span>
+            <p data-i18n-html="home.text">
               Profissional estudioso, autodidata e apaixonado por
               Desenvolvimento Web.
               <br />
@@ -87,6 +106,8 @@
               href="assets/portfolio/Currículo Igor Bandeira.pdf"
               target="_blank"
               class="btn btn-1"
+              data-i18n="home.resume"
+              data-i18n-attr="href:home.resumeFile"
               >Veja meu currículo!</a
             >
           </div>
@@ -113,8 +134,8 @@
           </div>
           <div class="about-content">
             <div class="section-title">
-              <h5 class="sub-title">Sobre</h5>
-              <h3 class="main-title">
+              <h5 class="sub-title" data-i18n="about.sub">Sobre</h5>
+              <h3 class="main-title" data-i18n="about.title">
                 Um pouco da minha jornada na programação:
               </h3>
               <ul class="line">
@@ -124,7 +145,7 @@
               </ul>
             </div>
             <!--===== Section Title =====-->
-            <p>
+            <p data-i18n="about.text">
               Desde criança a tecnologia me encantava, e a sua evolução era algo totalmente surpreendente para mim.
               Quando um pouco mais velho, mais exatamente no momento de se escolher uma faculdade, decidi que faria um curso
               para Desenvolvimento de Sistemas, já que matemática (raciocínio lógico) e inglês eram minhas matérias favoritas na escola, 
@@ -265,7 +286,7 @@
               <!--===== Skill Item =====-->
               <div class="skill-item">
                 <div class="skill-header">
-                  <h6 class="skill-title">MySQL e SQL Server</h6>
+                  <h6 class="skill-title" data-i18n="skill.sql">MySQL e SQL Server</h6>
                   <div class="skill-percentage">
                   </div>
                 </div>
@@ -278,7 +299,7 @@
                <!--===== Skill Item =====-->
                <div class="skill-item">
                 <div class="skill-header">
-                  <h6 class="skill-title">mongoDB e DynamoDB</h6>
+                  <h6 class="skill-title" data-i18n="skill.nosql">mongoDB e DynamoDB</h6>
                   <div class="skill-percentage">
                   </div>
                 </div>
@@ -365,8 +386,8 @@
       <div class="container">
         <div class="row">
           <div class="section-title text-align">
-            <h5 class="sub-title">Informações</h5>
-            <h3 class="main-title">Informações Complementares:</h3>
+            <h5 class="sub-title" data-i18n="info.sub">Informações</h5>
+            <h3 class="main-title" data-i18n="info.title">Informações Complementares:</h3>
             <ul class="line">
               <li></li>
               <li></li>
@@ -381,7 +402,7 @@
               <div class="icon">
                 <i class="fas fa-laptop-code"></i>
               </div>
-              <h3>Estudando atualmente:</h3>
+              <h3 data-i18n="info.studying">Estudando atualmente:</h3>
           <img
             src="https://w7.pngwing.com/pngs/7/894/png-transparent-csharp-plain-logo-icon.png"
             alt="" style="height: 50px"
@@ -398,12 +419,12 @@
               <div class="icon">
                 <i class="fa-solid fa-earth-europe"></i></fa-solid>
               </div>
-              <h3>Idiomas:</h3>
+              <h3 data-i18n="info.languages">Idiomas:</h3>
                 <img
                 src="https://s.w.org/images/core/emoji/13.0.1/svg/1f1fa-1f1f8.svg"
                 alt="" style="height: 20px"
               />
-              <p>
+              <p data-i18n="info.english">
               Inglês Fluente
               </p>
               <br>
@@ -411,7 +432,7 @@
               src="https://images.emojiterra.com/twitter/v14.0/512px/1f1ea-1f1f8.png"
               alt="" style="height: 20px"
             />
-            <p>
+            <p data-i18n="info.spanish">
              Espanhol Intermediário
             </p>
             </div>
@@ -423,7 +444,7 @@
               <div class="icon">
                 <i class="fa-solid fa-building-columns"></i>
               </div>
-              <h3>Educação:</h3>
+              <h3 data-i18n="info.education">Educação:</h3>
               <a href="https://lattes.cnpq.br/6722831954659580" target="_blank">
                 Lattes
               </a>
@@ -432,7 +453,7 @@
               src="https://gru.ifsp.edu.br/images/logos/Guarulhos-02.jpg"
               alt="" style="height: 80px"
               /></a>
-              <p>
+              <p data-i18n-html="info.educationText">
                 FEV. 2022 - DEZ. 2024
                 <br>
                 Graduação em Análise e Desenvolvimento de Sistemas
@@ -455,14 +476,14 @@
               <div class="icon">
                 <i class="fa-solid fa-award"></i>
               </div>
-              <h3>Premiações:</h3>
+              <h3 data-i18n="info.awards">Premiações:</h3>
               <a href="http://www.obmep.org.br/" target="_blank"><img
               src="https://www.infoescola.com/wp-content/uploads/2017/02/OBMEP-2017.jpg"
               alt="" style="height: 80px"
               /></a>
             <br>
             <br>
-              <p>
+              <p data-i18n-html="info.awardsText">
                 <strong>Menção Honrosa nos anos de 2017 e 2015</strong>
                 <br>
                 Concedido pelo Instituto Nacional de Matemática Pura e Aplicada
@@ -480,11 +501,11 @@
               <div class="icon">
                 <i class="fa-solid fa-book-open"></i>
               </div>
-              <h3>Cursos:</h3>
-              <p>
+              <h3 data-i18n="info.courses">Cursos:</h3>
+              <p data-i18n-html="info.coursesText">
                 AGO. 2025
                 <br>
-                C# PROGRMAÇÃO ORIENTADA A OBJETOS
+                C# PROGRAMAÇÃO ORIENTADA A OBJETOS
                 <br>
                 Udemy
                 <br>
@@ -511,12 +532,12 @@
               <div class="icon">
                 <i class="fa-solid fa-suitcase"></i>
               </div>
-              <h3>Experiência:</h3>
+              <h3 data-i18n="info.experience">Experiência:</h3>
               <a href="https://www.btgpactual.com" target="_blank"><img
               src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHHQ5Tv9w4TrEeM57E9gy4mLkYQzkKNs9qe2pL6emXTkGBCytopgW8P7c&s=10"
               alt="" style="height: 30px"
               /></a>
-                <p>
+                <p data-i18n-html="info.expBtg">
                 AGO. 2026 - ATUAL
                 <br>
                 ENGENHEIRO DE SOFTWARE
@@ -530,7 +551,7 @@
               src="https://cdn.cookielaw.org/logos/82b81c01-85cd-4ada-9c9d-656b3e5682dd/9be12e3b-5e10-436c-826d-d0dfc661f023/9c073e0c-345d-4dae-a9c4-b55a6c15e17f/banco-pan-logo-8.png"
               alt="" style="height: 30px"
               /></a>
-                <p>
+                <p data-i18n-html="info.expPan">
                 AGO. 2025 - JUL. 2026
                 <br>
                 ENGENHEIRO DE SOFTWARE
@@ -544,7 +565,7 @@
               src="https://teros.com.br/wp-content/uploads/2024/06/Teros-logo-violeta-sem-fundo.png"
               alt="" style="height: 30px"
               /></a>
-              <p>
+              <p data-i18n-html="info.expTeros">
                 JUN. 2024 - AGO. 2025
                 <br>
                 DESENVOLVEDOR WEB
@@ -571,8 +592,8 @@
       <div class="container">
         <div class="row">
           <div class="section-title text-align">
-            <h5 class="sub-title">Projetos</h5>
-            <h3 class="main-title">Meu portfólio de projetos:</h3>
+            <h5 class="sub-title" data-i18n="projects.sub">Projetos</h5>
+            <h3 class="main-title" data-i18n="projects.title">Meu portfólio de projetos:</h3>
             <ul class="line">
               <li></li>
               <li></li>
@@ -583,12 +604,13 @@
         </div>
         <div class="row">
           <div class="portfolio-filter">
-            <button type="button" class="active" data-filter="all">Todos</button>
-            <button type="button" data-filter="form">Formulários</button>
-            <button type="button" data-filter="animation">Animações</button>
-            <button type="button" data-filter="brands">Criação de Marcas</button>
-            <button type="button" data-filter="games">Jogos</button>
-            <button type="button" data-filter="todolists">To Do Lists</button>
+            <button type="button" class="active" data-filter="all" data-i18n="filter.all">Todos</button>
+            <button type="button" data-filter="form" data-i18n="filter.form">Formulários</button>
+            <button type="button" data-filter="animation" data-i18n="filter.animation">Animações</button>
+            <button type="button" data-filter="brands" data-i18n="filter.brands">Criação de Marcas</button>
+            <button type="button" data-filter="games" data-i18n="filter.games">Jogos</button>
+            <button type="button" data-filter="todolists" data-i18n="filter.todolists">To Do Lists</button>
+            <button type="button" data-filter="backend" data-i18n="filter.backend">Back-End</button>
           </div>
         </div>
         <div class="row">
@@ -599,7 +621,7 @@
                 <img src="assets/portfolio/Form.png" alt="" />
               </div>
               <div class="portfolio-info">
-                <a href="https://igorbandeira.github.io/Formulario-Interativo/" target="_blank"> <h4>Formulário Interativo</h4></a>
+                <a href="https://igorbandeira.github.io/Formulario-Interativo/" target="_blank"> <h4 data-i18n="project.formulario">Formulário Interativo</h4></a>
                 <div class="icon">
                   <i class="fa fa-search"></i>
                 </div>
@@ -655,7 +677,7 @@
                 <img src="assets/portfolio/Quiz_Copa.png" alt="" />
               </div>
               <div class="portfolio-info">
-                <a href="https://quiz-copamundo2022.wuaze.com" target="_blank"> <h4>Quiz Copa do Mundo de 2022</h4></a>
+                <a href="https://quiz-copamundo2022.wuaze.com" target="_blank"> <h4 data-i18n="project.quiz">Quiz Copa do Mundo de 2022</h4></a>
                 <div class="icon">
                   <i class="fa fa-search"></i>
                 </div>
@@ -816,6 +838,20 @@
           </div>
          </div>
         </div>
+      <!--===== portfolio-item start =====-->
+      <div class="portfolio-item" data-category="backend">
+        <div class="portfolio-item-inner">
+          <div class="portfolio-img">
+            <img src="./assets/portfolio/DDD Clean Hexagonal Arch.jpg" alt="" />
+          </div>
+          <div class="portfolio-info">
+            <a href="https://github.com/IgorBandeira/HelpDesk---Patterns" target="_blank"> <h4 data-i18n="project.ddd">Domain-Driven Design, Clean Architecture e Hexagonal Architecture: um estudo de caso sobre refatoração de arquiteturas em camadas</h4></a>
+           <div class="icon">
+            <i class="fa fa-search"></i>
+           </div>
+          </div>
+         </div>
+        </div>
       <!--===== portfolio-item end =====-->
         </div>
       </div>
@@ -829,8 +865,8 @@
       <div class="container">
         <div class="row">
           <div class="section-title text-align">
-            <h5 class="sub-title">Contato</h5>
-            <h3 class="main-title">Entre em contato comigo:</h3>
+            <h5 class="sub-title" data-i18n="contact.sub">Contato</h5>
+            <h3 class="main-title" data-i18n="contact.title">Entre em contato comigo:</h3>
             <ul class="line">
               <li></li>
               <li></li>
@@ -844,7 +880,7 @@
           <div class="contact-item">
             <div class="contact-item-inner">
               <a href="https://wa.me/5511994101326" target="_blank"><i class="fab fa-whatsapp" style="font-size: 60px"></i></a>
-              <span>Fale comigo pelo WhatsApp:</span>
+              <span data-i18n="contact.whatsapp">Fale comigo pelo WhatsApp:</span>
               <p>+55 11 99410-1326</p>
             </div>
           </div>
@@ -853,7 +889,7 @@
           <div class="contact-item">
             <div class="contact-item-inner">
               <a href="mailto:igorbandeirasouza03@gmail.com"  target="_blank"> <i class="fas fa-envelope" style="font-size: 60px"></i></a>
-              <span>Fale comigo pelo E-mail:</span>
+              <span data-i18n="contact.email">Fale comigo pelo E-mail:</span>
               <p>igorbandeirasouza03@gmail.com</p>
             </div>
           </div>
@@ -862,7 +898,7 @@
           <div class="contact-item">
             <div class="contact-item-inner">
               <a href="http://linkedin.com/in/igorbandeirasouza/" target="_blank"><i class="fab fa-linkedin" style="font-size: 60px"></i></a>
-              <span>Fale comigo pelo Linkedin:</span>
+              <span data-i18n="contact.linkedin">Fale comigo pelo Linkedin:</span>
               <p>linkedin.com/in/igorbandeirasouza/</p>
             </div>
           </div>
@@ -874,7 +910,7 @@
     <footer class="footer">
       <div class="container">
         <div class="row justify-content-center">
-          <p class="copyright-text">&copy; 2026 por Igor Bandeira de Souza</p>
+          <p class="copyright-text" data-i18n-html="footer.copyright">&copy; 2026 por Igor Bandeira de Souza</p>
         </div>
       </div>
     </footer>
@@ -883,7 +919,7 @@
           <div class="lightbox">
             <div class="lightbox-content">
                 <div class="lightbox-close">&times;</div>
-                <img src="/assets/portfolio/Form.png" onclick="nextItem()" class="lightbox-img" alt="">
+                <img src="assets/portfolio/Form.png" onclick="nextItem()" class="lightbox-img" alt="">
                 <div class="lightbox-caption">
                     <div class="caption-text"></div>
                     <div class="caption-counter"></div>
@@ -895,6 +931,7 @@
             </div>
         </div>
         <!--===== Lightbox End =====-->
+    <script src="i18n.js"></script>
     <script src="main.js"></script>
     <script
     src="https://kit.fontawesome.com/f77927e0e6.js"

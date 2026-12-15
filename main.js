@@ -126,7 +126,8 @@ function changeItem() {
   lightboxImg.src = imgSrc;
   lightboxText.innerHTML =
     PortfolioItems[itemIndex].querySelector("h4").innerHTML;
-  lightboxCounter.innerHTML = itemIndex + 1 + " of " + totalportfolioItem;
+  lightboxCounter.innerHTML =
+    itemIndex + 1 + " " + i18n.t("lightbox.of") + " " + totalportfolioItem;
 }
 // close lightbox
 lightbox.addEventListener("click", function (event) {
@@ -134,3 +135,23 @@ lightbox.addEventListener("click", function (event) {
     toggleLightbox();
   }
 });
+
+/*===== Theme Toggle (claro/escuro) =====*/
+const themeToggle = document.getElementById("theme-toggle");
+function applyThemeIcon() {
+  const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+  const icon = themeToggle.querySelector("i");
+  icon.className = isDark ? "fas fa-sun" : "fas fa-moon";
+}
+if (themeToggle) {
+  applyThemeIcon();
+  themeToggle.addEventListener("click", () => {
+    const next =
+      document.documentElement.getAttribute("data-theme") === "dark"
+        ? "light"
+        : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    localStorage.setItem("theme", next);
+    applyThemeIcon();
+  });
+}
